@@ -30,7 +30,7 @@
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.74.0",
     "webpack": "^5.113.0",
-    "webpack-cli": "^7.3.1"
+    "webpack-cli": "^8.0.0"
   },
   "overrides": {
     "@redhat-actions/action-io-generator": {
